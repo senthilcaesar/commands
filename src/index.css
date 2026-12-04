@@ -45,7 +45,7 @@
 
 [data-theme='light'] {
   /* Light Theme — graphite on cream paper */
-  --bg-main: #fefdf8;
+  --bg-main: #ffffff;
   --bg-sidebar: #f9f8f1;
   --bg-card: rgba(255, 254, 251, 0.96);
   --bg-card-hover: rgba(255, 255, 255, 0.99);
