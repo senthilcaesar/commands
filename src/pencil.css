@@ -207,12 +207,27 @@ body::after {
 .command-card {
   background: var(--bg-card) !important;
   border: var(--glass-border) !important;
-  border-radius: var(--sketch-radius) !important;
+  border-radius: var(--card-radius) !important;
   box-shadow: 3px 4px 0 -1px var(--pencil-light);
 }
 
-.command-card:nth-child(even) {
-  border-radius: var(--sketch-radius-alt) !important;
+/* The card opens the pop-up, so its empty space shows a hand */
+.command-card {
+  cursor: pointer;
+}
+
+/* Text inside the card keeps the text cursor so users can select and copy it */
+.command-card h3,
+.command-card p,
+.command-card code,
+.command-card .category-tag {
+  cursor: text;
+}
+
+/* Links and buttons inside the card still show a hand */
+.command-card a,
+.command-card button {
+  cursor: pointer;
 }
 
 .command-card:hover {
@@ -220,11 +235,11 @@ body::after {
 }
 
 .command-card:not(.command-card-list):hover {
-  transform: translateY(-2px) rotate(-0.4deg);
+  transform: translateY(-2px);
 }
 
 .command-card-list:hover {
-  transform: translateX(6px) rotate(-0.2deg);
+  transform: translateX(6px);
 }
 
 .command-card h3,
@@ -291,7 +306,7 @@ body::after {
 .snippet-block {
   background-color: var(--bg-code) !important;
   border: 1.2px dashed var(--border-subtle) !important;
-  border-radius: var(--sketch-radius-alt) !important;
+  border-radius: var(--card-radius) !important;
 }
 
 .command-card code {
@@ -360,7 +375,7 @@ body::after {
 }
 
 .modal-content {
-  border-radius: var(--sketch-radius) !important;
+  border-radius: var(--card-radius) !important;
   border: var(--glass-border) !important;
   box-shadow: 5px 7px 0 -1px var(--border-subtle) !important;
 }
@@ -403,18 +418,14 @@ body::after {
   padding: 1rem;
   background: var(--bg-card);
   border: 1.4px solid var(--border-subtle);
-  border-radius: var(--sketch-radius-alt);
+  border-radius: var(--card-radius);
   box-shadow: 2px 3px 0 -1px var(--pencil-light);
   color: var(--text-primary);
   transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
-.bento-tile:nth-child(even) {
-  border-radius: var(--sketch-radius);
-}
-
 .bento-tile:hover {
-  transform: translateY(-2px) rotate(-0.4deg);
+  transform: translateY(-2px);
   box-shadow: 3px 5px 0 -1px var(--border-subtle);
 }
 

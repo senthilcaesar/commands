@@ -18,7 +18,11 @@ const CommandCard = ({ command, viewMode = 'grid', onOpen }) => {
     role: 'button',
     tabIndex: 0,
     'aria-label': `Open ${cmdText}`,
-    onClick: () => onOpen?.(command),
+    onClick: () => {
+      // Don't open the pop-up when the user has just selected text to copy
+      if (window.getSelection()?.toString()) return;
+      onOpen?.(command);
+    },
     onKeyDown: (e) => {
       if (e.target !== e.currentTarget) return;
       if (e.key === 'Enter' || e.key === ' ') {

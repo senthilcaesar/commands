@@ -9,6 +9,7 @@
   --font-title: 'Caveat', 'Patrick Hand', cursive;
   --sketch-radius: 255px 12px 225px 12px / 12px 225px 12px 255px;
   --sketch-radius-alt: 12px 225px 12px 255px / 255px 12px 225px 12px;
+  --card-radius: 10px;
 
   /* Dark Theme — charcoal on dark paper */
   --bg-main: #262523;
@@ -44,8 +45,8 @@
 
 [data-theme='light'] {
   /* Light Theme — graphite on cream paper */
-  --bg-main: #f8f6f1;
-  --bg-sidebar: #f2efe8;
+  --bg-main: #fefdf8;
+  --bg-sidebar: #f9f8f1;
   --bg-card: rgba(255, 254, 251, 0.96);
   --bg-card-hover: rgba(255, 255, 255, 0.99);
   --accent-primary: #262626;
